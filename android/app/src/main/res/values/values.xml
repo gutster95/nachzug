@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Nachzug</string>
+    <color name="launcher">#3F6288</color>
+    <color name="ground">#171B22</color>
+    <style name="Theme.Nachzug" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+</resources>

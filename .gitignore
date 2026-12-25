@@ -1,0 +1,19 @@
+.DS_Store
+# Own games, they contain names of other people
+/PGN/
+android/app/src/test/resources/private.*
+# Signing
+*.jks
+*.keystore
+keystore.properties
+# Internal notes and early mockup
+/CLAUDE.md
+/design/*.*
+# Build output
+*.apk
+node_modules/
+build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
